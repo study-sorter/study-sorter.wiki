@@ -1,4 +1,5 @@
 **Tytuł projektu:** Study Sorter
+
 **Skład grupy:** Angelika Balcerzak, Paweł Tartanus, Katarzyna Kupis 
 **Język:** Kotlin
 **Środowisko:** Android studio/IntelliJ 
