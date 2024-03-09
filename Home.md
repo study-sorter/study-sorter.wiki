@@ -11,6 +11,7 @@ Głównym celem aplikacji mobilnej na android jest organizacja materiałów do n
 ***
 
 **Plan projektu**
+
 **1. Baza danych (Firebase)**
 - przesyłanie danych między urządzeniami
 - dostęp dla innych użytkowników 
