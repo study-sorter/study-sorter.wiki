@@ -4,7 +4,7 @@
 
 **Język:** Kotlin
 
-**Środowisko:** Android studio/IntelliJ 
+**Środowisko:** Android Studio / IntelliJ 
 
 Głównym celem aplikacji mobilnej na android jest organizacja materiałów do nauki. Umożliwia ona podpięcie notatek, linków i zdjęć pod dany przedmiot, tak aby znajdowały się one uporządkowane w jednym miejscu. Użytkownik będzie miał możliwość sortowania, i wyświetlania plików. Dostępne będą też dodatkowe funkcje takie jak kalendarz z powiadomieniami czy planer godzinowy nauki.
 
