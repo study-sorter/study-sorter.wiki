@@ -20,6 +20,7 @@ Głównym celem aplikacji mobilnej na android jest organizacja materiałów do n
 **2. Strona główna**
 - logowanie
 - profil użytkownika 
+- podział na kierunek studiów/kursy
 - podział na semestry
 - podział na przedmioty
 - stworzenie akcji do wyświetlenia zawartości przedmiotu
